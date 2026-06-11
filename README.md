@@ -1,2 +1,5 @@
-# project-sali
-the most secret project of history. 
+## Technologies I Use
+
+python
+javascript
+C++
