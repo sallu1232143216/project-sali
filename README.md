@@ -8,4 +8,7 @@ C++
 
 build one most powerful softwares
 make my own ai
-launch another ai stronger then claude ipus 4.8
+launch another ai stronger then claude opus 4.8
+
+
+
